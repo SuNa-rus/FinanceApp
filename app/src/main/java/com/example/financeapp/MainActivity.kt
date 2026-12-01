@@ -13,7 +13,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             FinanceAppTheme {
-                FinanceNavigation()
+                FinanceApp((application as FinanceApplication).repository)
             }
         }
     }

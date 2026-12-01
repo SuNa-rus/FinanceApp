@@ -21,4 +21,14 @@
   <string name="settings_title">Настройки</string>
   <string name="settings_show_balance">Показывать баланс</string>
   <string name="settings_back">Назад</string>
+    <string name="mvi_balance">Баланс: %1$d ₽</string>
+    <string name="mvi_add">Добавить операцию</string>
+    <string name="mvi_empty_history">Операций пока нет</string>
+    <string name="mvi_editor_title">Новая операция</string>
+    <string name="mvi_retry">Повторить</string>
+    <string name="mvi_save">Сохранить</string>
+    <string name="mvi_saving">Сохранение…</string>
+    <string name="mvi_save_failed">Не удалось сохранить операцию. Попробуйте ещё раз.</string>
+    <string name="mvi_amount_error">Введите целую сумму больше нуля</string>
+    <string name="mvi_description_error">Введите описание</string>
 </resources>
