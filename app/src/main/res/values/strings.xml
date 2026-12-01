@@ -21,4 +21,10 @@
   <string name="settings_title">Настройки</string>
   <string name="settings_show_balance">Показывать баланс</string>
   <string name="settings_back">Назад</string>
+  <string name="async_title">Загрузка операций</string>
+  <string name="async_open_legacy">Открыть Legacy 2</string>
+  <string name="async_load">Загрузить операции</string>
+  <string name="async_retry">Повторить</string>
+  <string name="async_simulate_error">Имитировать ошибку</string>
+  <string name="async_error">Не удалось загрузить операции. Попробуйте ещё раз.</string>
 </resources>

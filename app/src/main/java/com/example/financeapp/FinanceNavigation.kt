@@ -29,7 +29,10 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import com.example.financeapp.coroutines.AsyncTransactionsScreen
+import com.example.financeapp.coroutines.AsyncTransactionsViewModel
 
+private const val ASYNC_TRANSACTIONS_ROUTE = "async-transactions"
 private const val TRANSACTIONS_ROUTE = "transactions"
 private const val SETTINGS_ROUTE = "settings"
 
@@ -42,8 +45,20 @@ internal fun FinanceNavigation() {
 
     NavHost(
         navController = navController,
-        startDestination = TRANSACTIONS_ROUTE,
+        startDestination = ASYNC_TRANSACTIONS_ROUTE,
     ) {
+        composable(ASYNC_TRANSACTIONS_ROUTE) {
+            val viewModel: AsyncTransactionsViewModel = viewModel()
+            AsyncTransactionsScreen(
+                viewModel = viewModel,
+                onOpenLegacy = {
+                    viewModel.cancelLoad()
+                    navController.navigate(TRANSACTIONS_ROUTE) {
+                        launchSingleTop = true
+                    }
+                },
+            )
+        }
         composable(TRANSACTIONS_ROUTE) {
             TransactionScreen(
                 viewModel = transactionViewModel,
